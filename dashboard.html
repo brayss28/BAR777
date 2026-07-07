@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlantic City - Panel de Control</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dashboard-body">
+    
+    <!-- Barra Lateral Izquierda -->
+    <aside class="sidebar">
+        <div class="brand">
+            <span class="logo-icon">♠</span>
+            <div>
+                <h3>ATLANTIC CITY</h3>
+                <p class="brand-sub">CASINO</p>
+            </div>
+        </div>
+        <nav class="menu">
+            <a href="#" class="menu-link active" data-target="vista-dashboard">🏠 Dashboard</a>
+            <a href="#" class="menu-link" data-target="vista-clientes">👥 Clientes</a>
+            <a href="#" class="menu-link" data-target="vista-segmentacion">👥 Segmentación</a>
+            <a href="#" class="menu-link" data-target="vista-promociones">🚀 Promociones</a>
+            <a href="#" class="menu-link" data-target="vista-reportes">📝 Reportes</a>
+            <a href="#" class="menu-link disabled">🔔 Atención al Cliente</a>
+            <a href="#" class="menu-link disabled">🤖 Automatización</a>
+            <a href="#" class="menu-link disabled">⚙️ Configuración</a>
+        </nav>
+        <div class="user-profile">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=60" alt="Admin" class="avatar-img">
+            <div>
+                <h4>Brayan</h4>
+                <p>Administrador</p>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Contenedor de las Vistas -->
+    <main class="main-content">
+        <header class="top-header">
+            <div class="search-container">
+                <input type="text" placeholder="Buscar clientes, promociones, reportes..." class="search-bar">
+            </div>
+            <div class="header-right">
+                <span class="icon-btn">🔔</span>
+                <span class="icon-btn">✉️</span>
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=60" alt="Admin" class="avatar-mini">
+            </div>
+        </header>
+
+        <!-- PESTAÑA 1: DASHBOARD (Imagen 1) -->
+        <section id="vista-dashboard" class="content-body tab-content active">
+            <div class="title-row">
+                <h2>Dashboard</h2>
+                <div class="filter-actions">
+                    <div class="date-badge">📅 01/05/2024 - 31/05/2024 ▾</div>
+                    <button class="btn-filter">🎛️ Filtros</button>
+                </div>
+            </div>
+            
+            <div class="metrics-grid">
+                <div class="card metric-card">
+                    <div class="metric-info">
+                        <h4>Clientes Activos (Hoy)</h4>
+                        <h3>1,245</h3>
+                        <span class="trend up">▲ 12.5% vs ayer</span>
+                    </div>
+                    <span class="metric-icon purple-i">👤</span>
+                </div>
+                <div class="card metric-card">
+                    <div class="metric-info">
+                        <h4>Clientes Activos (Este Mes)</h4>
+                        <h3>8,732</h3>
+                        <span class="trend up">▲ 18.3% vs mes anterior</span>
+                    </div>
+                    <span class="metric-icon green-i">📈</span>
+                </div>
+                <div class="card metric-card">
+                    <div class="metric-info">
+                        <h4>Visitas Totales</h4>
+                        <h3>28,650</h3>
+                        <span class="trend up">▲ 15.7% vs mes anterior</span>
+                    </div>
+                    <span class="metric-icon orange-i">👥</span>
+                </div>
+                <div class="card metric-card">
+                    <div class="metric-info">
+                        <h4>Tasa de Conversión</h4>
+                        <h3>24.6%</h3>
+                        <span class="trend up">▲ 4.2% vs mes anterior</span>
+                    </div>
+                    <span class="metric-icon blue-i">🎯</span>
+                </div>
+            </div>
+
+            <div class="charts-grid">
+                <div class="card main-chart">
+                    <div class="chart-header">
+                        <h4>Visitas por Día</h4>
+                        <div class="dropdown-mock">Este Mes ▾</div>
+                    </div>
+                    <!-- Gráfica multi-barra como la imagen 1 -->
+                    <div class="bar-chart-full">
+                        <div class="bar" style="height: 35%"></div>
+                        <div class="bar" style="height: 50%"></div>
+                        <div class="bar" style="height: 40%"></div>
+                        <div class="bar" style="height: 55%"></div>
+                        <div class="bar" style="height: 30%"></div>
+                        <div class="bar" style="height: 65%"></div>
+                        <div class="bar" style="height: 45%"></div>
+                        <div class="bar" style="height: 70%"></div>
+                        <div class="bar" style="height: 50%"></div>
+                        <div class="bar" style="height: 85%"></div>
+                        <div class="bar" style="height: 40%"></div>
+                        <div class="bar" style="height: 90%"></div>
+                        <div class="bar" style="height: 60%"></div>
+                        <div class="bar" style="height: 75%"></div>
+                        <div class="bar" style="height: 50%"></div>
+                    </div>
+                    <div class="chart-labels">
+                        <span>01 May</span><span>06 May</span><span>11 May</span><span>16 May</span><span>21 May</span><span>26 May</span><span>31 May</span>
+                    </div>
+                </div>
+                <div class="card side-chart">
+                    <h4>Ingresos Estimados</h4>
+                    <h3>$1,245,780</h3>
+                    <span class="trend up">▲ 11.3% vs mes anterior</span>
+                    <!-- Simulación de línea neón morada de tu imagen -->
+                    <div class="line-chart-mock">
+                        <svg viewBox="0 0 100 40" class="neon-line-svg">
+                            <path d="M0,35 Q15,25 30,30 T60,15 T90,5 T100,2" fill="none" stroke="#d81b60" stroke-width="2" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="charts-grid" style="margin-top: 20px;">
+                <div class="card donut-card">
+                    <h4>Distribución por Segmento</h4>
+                    <div class="donut-container">
+                        <div class="donut-graphic"></div>
+                        <div class="donut-legends">
+                            <p><span class="dot purple"></span> VIP <strong>35%</strong></p>
+                            <p><span class="dot blue"></span> Frecuentes <strong>25%</strong></p>
+                            <p><span class="dot cyan"></span> Ocasionales <strong>20%</strong></p>
+                            <p><span class="dot orange"></span> Nuevos <strong>20%</strong></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card activities-card">
+                    <div class="chart-header">
+                        <h4>Actividades Recientes</h4>
+                        <a href="#" class="view-all">Ver todas</a>
+                    </div>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <span class="act-icon p-bg">🏠</span>
+                            <div class="act-text">
+                                <p>Promoción "Noche de Blackjack" enviada a segmento VIP</p>
+                                <span class="act-time">Hoy, 11:32 AM</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <span class="act-icon u-bg">👤</span>
+                            <div class="act-text">
+                                <p>Nuevo cliente registrado: Juan Pérez</p>
+                                <span class="act-time">Hoy, 10:15 AM</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <span class="act-icon g-bg">📅</span>
+                            <div class="act-text">
+                                <p>Promoción "Happy Hour Slots" programada</p>
+                                <span class="act-time">Ayer, 04:45 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PESTAÑA 2: CLIENTES (Imagen 2) -->
+        <section id="vista-clientes" class="content-body tab-content">
+            <div class="title-row">
+                <h2>Gestión de Clientes</h2>
+                <button class="btn-magenta">+ Nuevo Cliente</button>
+            </div>
+            
+            <div class="filter-row">
+                <input type="text" placeholder="🔍 Buscar por nombre, DNI, correo, teléfono..." class="search-table">
+                <button class="btn-filter">🎛️ Filtros Avanzados ▾</button>
+                <button class="btn-download">📥</button>
+            </div>
+
+            <div class="card table-container">
+                <table class="custom-table">
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>DNI</th>
+                            <th>Teléfono</th>
+                            <th>Correo Electrónico</th>
+                            <th>Segmento</th>
+                            <th>Última Visita</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="user-badge p-circle">JP</span> Juan Pérez</td>
+                            <td>45678912</td>
+                            <td>987 654 321</td>
+                            <td>juanperez@mail.com</td>
+                            <td><span class="tag tag-vip">VIP</span></td>
+                            <td>30/05/2024</td>
+                            <td class="actions-cell">👁️ ✏️ 💬</td>
+                        </tr>
+                        <tr>
+                            <td><span class="user-badge b-circle">MG</span> María García</td>
+                            <td>12458946</td>
+                            <td>912 345 678</td>
+                            <td>maria@mail.com</td>
+                            <td><span class="tag tag-frecuente">Frecuente</span></td>
+                            <td>28/05/2024</td>
+                            <td class="actions-cell">👁️ ✏️ 💬</td>
+                        </tr>
+                        <tr>
+                            <td><span class="user-badge g-circle">CL</span> Carlos López</td>
+                            <td>78912345</td>
+                            <td>908 765 432</td>
+                            <td>carlos@mail.com</td>
+                            <td><span class="tag tag-ocasional">Ocasional</span></td>
+                            <td>28/05/2024</td>
+                            <td class="actions-cell">👁️ ✏️ 💬</td>
+                        </tr>
+                        <tr>
+                            <td><span class="user-badge p-circle">AT</span> Ana Torres</td>
+                            <td>65498712</td>
+                            <td>923 456 789</td>
+                            <td>anatorres@mail.com</td>
+                            <td><span class="tag tag-vip">VIP</span></td>
+                            <td>27/05/2024</td>
+                            <td class="actions-cell">👁️ ✏️ 💬</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div class="pagination">
+                    <button class="page-btn">◀</button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <span>...</span>
+                    <button class="page-btn">18</button>
+                    <button class="page-btn">▶</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PESTAÑA 3: SEGMENTACIÓN (Vacio / Adicional para consistencia) -->
+        <section id="vista-segmentacion" class="content-body tab-content">
+            <h2>Segmentación de Mercado</h2>
+            <p style="color: var(--text-gray); margin-top:15px;">Módulo de segmentación inteligente de base de datos de casino.</p>
+        </section>
+
+        <!-- PESTAÑA 4: PROMOCIONES (Imagen 3) -->
+        <section id="vista-promociones" class="content-body tab-content">
+            <div class="title-row">
+                <h2>Gestión de Promociones</h2>
+                <button class="btn-magenta">+ Nueva Promoción</button>
+            </div>
+
+            <div class="tabs-sub-menu">
+                <span class="sub-tab active">Todas</span>
+                <span class="sub-tab">Programadas</span>
+                <span class="sub-tab">Activas</span>
+                <span class="sub-tab">Finalizadas</span>
+                <span class="sub-tab">Borradores</span>
+            </div>
+
+            <div class="card table-container">
+                <table class="custom-table">
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Tipo</th>
+                            <th>Dirigida a</th>
+                            <th>Vigencia</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Noche de Blackjack</td>
+                            <td>Descuento</td>
+                            <td>Segmentos VIP</td>
+                            <td>01/05/2024 - 31/05/2024</td>
+                            <td><span class="status-pill active-pill">● Activo</span></td>
+                            <td class="actions-cell">👁️ ✏️</td>
+                        </tr>
+                        <tr>
+                            <td>Happy Hour Slots</td>
+                            <td>Beneficio</td>
+                            <td>Todos los Clientes</td>
+                            <td>15/05/2024 - 15/06/2024</td>
+                            <td><span class="status-pill promo-pill">● Programada</span></td>
+                            <td class="actions-cell">👁️ ✏️</td>
+                        </tr>
+                        <tr>
+                            <td>Bonificación Cumpleaños</td>
+                            <td>Descuento</td>
+                            <td>Clientes con Cumpleaños</td>
+                            <td>01/06/2024 - 30/06/2024</td>
+                            <td><span class="status-pill active-pill">● Activo</span></td>
+                            <td class="actions-cell">👁️ ✏️</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Fila de mini tarjetas de la imagen 3 -->
+            <div class="metrics-grid" style="margin-top:25px;">
+                <div class="card small-metric">
+                    <h4>Promociones Activas</h4>
+                    <h3>12</h3>
+                </div>
+                <div class="card small-metric">
+                    <h4>Programadas</h4>
+                    <h3>8</h3>
+                </div>
+                <div class="card small-metric">
+                    <h4>Finalizadas</h4>
+                    <h3>15</h3>
+                </div>
+                <div class="card small-metric">
+                    <h4>Tasa de Apertura Promedio</h4>
+                    <h3>28.6%</h3>
+                </div>
+                <div class="card small-metric">
+                    <h4>Tasa de Uso Promedio</h4>
+                    <h3>14.3%</h3>
+                </div>
+            </div>
+
+            <!-- Alertas de la parte inferior de la imagen 3 -->
+            <div class="card alerts-card" style="margin-top: 20px;">
+                <h4>Alertas</h4>
+                <div class="alert-item error">⚠️ 3 promociones están por vencer en los próximos 7 días.</div>
+                <div class="alert-item warning">⚠️ 2 promociones no tienen segmentos asignados.</div>
+                <div class="alert-item info">⚠️ 1 promoción tiene bajo rendimiento (&lt;10% tasa de uso).</div>
+            </div>
+        </section>
+
+        <!-- PESTAÑA 5: REPORTES (Imagen 4 con barra lateral derecha) -->
+        <section id="vista-reportes" class="content-body tab-content">
+            <div class="report-layout">
+                <div class="report-left-side">
+                    <div class="title-row">
+                        <h2>Reportes y Dashboard de Analítica</h2>
+                    </div>
+
+                    <div class="filter-row">
+                        <div class="dropdown-mock">📅 01/05/2024 - 31/05/2024 ▾</div>
+                        <div class="dropdown-mock">Todos los Segmentos ▾</div>
+                        <div class="dropdown-mock">Todas las Gerencias ▾</div>
+                        <button class="btn-filter-purple">📤 Exportar ▾</button>
+                    </div>
+
+                    <div class="metrics-grid">
+                        <div class="card">
+                            <h4>Clientes Activos</h4>
+                            <h3>8,732</h3>
+                            <span class="trend up">▲ 18.3%</span>
+                        </div>
+                        <div class="card">
+                            <h4>Visitas Totales</h4>
+                            <h3>28,650</h3>
+                            <span class="trend up">▲ 15.7%</span>
+                        </div>
+                        <div class="card">
+                            <h4>Tasa de Conversión</h4>
+                            <h3>24.6%</h3>
+                            <span class="trend up">▲ 4.2%</span>
+                        </div>
+                        <div class="card">
+                            <h4>Ingresos Estimados</h4>
+                            <h3>$1,245,780</h3>
+                            <span class="trend up">▲ 11.3%</span>
+                        </div>
+                    </div>
+
+                    <div class="charts-grid">
+                        <div class="card">
+                            <h4>Visitas por Día</h4>
+                            <div class="bar-chart-full">
+                                <div class="bar" style="height: 40%"></div>
+                                <div class="bar" style="height: 60%"></div>
+                                <div class="bar" style="height: 35%"></div>
+                                <div class="bar" style="height: 70%"></div>
+                                <div class="bar" style="height: 50%"></div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <h4>Tendencia de Ingresos</h4>
+                            <div class="line-chart-mock">
+                                <svg viewBox="0 0 100 40" class="neon-line-svg">
+                                    <path d="M0,38 L20,25 L40,30 L60,18 L80,10 L100,5" fill="none" stroke="#e91e63" stroke-width="2" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="charts-grid" style="margin-top:20px;">
+                        <div class="card">
+                            <h4>Distribución por Segmento</h4>
+                            <div class="donut-graphic" style="margin: 15px auto;"></div>
+                        </div>
+                        <div class="card">
+                            <h4>Conversión de Promociones</h4>
+                            <div class="bar-chart-full" style="align-items: flex-end; gap: 20px;">
+                                <div class="bar magenta-b" style="height: 50%"></div>
+                                <div class="bar magenta-b" style="height: 40%"></div>
+                                <div class="bar magenta-b" style="height: 70%"></div>
+                                <div class="bar magenta-b" style="height: 45%"></div>
+                                <div class="bar magenta-b" style="height: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Barra lateral de Reporte Rápido (Lado derecho de la imagen 4) -->
+                <div class="report-right-sidebar">
+                    <h4>Reporte Rápido</h4>
+                    <div class="quick-links">
+                        <div class="q-item">📄 Resumen de Clientes</div>
+                        <div class="q-item">📊 Rendimiento de Promociones</div>
+                        <div class="q-item">📈 Ingresos y Visitas</div>
+                        <div class="q-item">👥 Clientes por Segmento</div>
+                        <div class="q-item">🎯 Actividad de Campañas</div>
+                    </div>
+
+                    <h4 style="margin-top:30px;">Exportar Reporte</h4>
+                    <button class="btn-side-exp pdf-b">Exportar a PDF</button>
+                    <button class="btn-side-exp excel-b">Exportar a Excel</button>
+
+                    <!-- Elemento decorativo de Slot/Ruleta 777 neón de tu captura -->
+                    <div class="casino-decor">
+                        <div class="slot-machine">
+                            <span>7</span><span>7</span><span>7</span>
+                        </div>
+                        <div class="coins">🪙 🪙 🪙</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- JS de Navegación limpia -->
+    <script>
+        const links = document.querySelectorAll('.menu-link:not(.disabled)');
+        const contents = document.querySelectorAll('.tab-content');
+
+        links.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                links.forEach(item => item.classList.remove('active'));
+                this.classList.add('active');
+
+                contents.forEach(content => content.classList.remove('active'));
+                const vistaId = this.getAttribute('data-target');
+                document.getElementById(vistaId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
